@@ -1,0 +1,8 @@
+{$NIGHTFRAME_DOMAIN} {
+	header Strict-Transport-Security "max-age=31536000"
+	encode zstd gzip
+	reverse_proxy app:8000 {
+		header_up X-Nightframe-Proxy-Token {$NIGHTFRAME_PROXY_TOKEN}
+		header_up X-Nightframe-Client-IP {http.request.remote.host}
+	}
+}

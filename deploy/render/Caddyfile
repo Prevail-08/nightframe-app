@@ -1,0 +1,28 @@
+{
+	admin off
+	persist_config off
+	auto_https off
+}
+
+(nightframe_backend) {
+	reverse_proxy 127.0.0.1:8090 {
+		header_up Host {$RENDER_EXTERNAL_HOSTNAME}
+		header_up X-Nightframe-Proxy-Token {$NIGHTFRAME_PROXY_TOKEN}
+		header_up X-Nightframe-Client-IP {http.request.remote.host}
+	}
+}
+
+http://:{$PORT} {
+	@public host {$RENDER_EXTERNAL_HOSTNAME}
+	@health path /healthz
+	route {
+		handle @health {
+			import nightframe_backend
+		}
+		handle @public {
+			header Strict-Transport-Security "max-age=31536000"
+			import nightframe_backend
+		}
+		respond "Open the public Nightframe address." 421
+	}
+}

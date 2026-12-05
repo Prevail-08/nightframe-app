@@ -1,0 +1,12 @@
+.git
+.env*
+**/.env*
+**/__pycache__
+**/node_modules
+**/dist
+**/*.sqlite*
+**/*.log
+instance
+media
+docs
+tests

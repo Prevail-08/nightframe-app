@@ -1,0 +1,96 @@
+.nf-download-dialog {
+    width: min(36rem, calc(100% - 1.5rem));
+    max-height: calc(100dvh - 2rem);
+    padding: 0;
+    color: #f2eee7;
+    background: #19181b;
+    border: 1px solid #433d37;
+    border-radius: .8rem;
+    box-shadow: 0 1.5rem 6rem #000a;
+}
+.nf-download-dialog::backdrop { background: #080709c9; }
+.nf-download-shell { display: grid; gap: 1rem; padding: clamp(1rem, 3vw, 1.45rem); }
+.nf-download-heading { display: flex; align-items: center; gap: .9rem; border-bottom: 1px solid #373238; padding-bottom: 1rem; }
+.nf-download-heading img, .nf-download-library img {
+    flex: none;
+    display: block;
+    width: 3.8rem;
+    height: 5rem;
+    object-fit: cover;
+    border-radius: .35rem;
+    background: #28252a;
+}
+.nf-download-heading h2, .nf-download-library h1 { font-weight: 640; margin: 0; }
+.nf-download-heading p { margin: .1rem 0 0; color: #d1c8bb; }
+.nf-download-close {
+    align-self: start;
+    margin-inline-start: auto;
+    flex: none;
+    width: 2.3rem;
+    height: 2.3rem;
+    color: inherit;
+    background: #28262b;
+    border: 1px solid #454046;
+    border-radius: .4rem;
+    cursor: pointer;
+    font-size: 1.4rem;
+}
+.nf-download-variants { display: grid; gap: .5rem; border: 0; min-inline-size: 0; padding: 0; margin: 0; }
+.nf-download-variants legend { padding: 0 0 .5rem; color: #d5ccc0; font-weight: 560; }
+.nf-download-variants label, .nf-download-episodes > li > label {
+    display: flex;
+    gap: .6rem;
+    align-items: center;
+    padding: .57rem .65rem;
+    background: #242226;
+    border: 1px solid #3e393f;
+    border-radius: .38rem;
+    cursor: pointer;
+}
+.nf-download-variants label:has(:checked), .nf-download-episodes > li > label:has(:checked) { border-color: #af874f; }
+.nf-download-shell :is(input[type=checkbox], input[type=radio]), .nf-download-library progress { accent-color: var(--accent); }
+.nf-download-variants p, .nf-download-queue :is(h3, p), .nf-download-library p { margin: 0; }
+.nf-download-actions { display: flex; flex-wrap: wrap; gap: .48rem; }
+.nf-download-actions .nf-action, .nf-download-queue > button { min-height: 2.5rem; font-size: .9rem; }
+.nf-download-shell footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .5rem;
+    color: #bfb7ab;
+    font-size: .85rem;
+    border-top: 1px solid #373238;
+    padding-top: .8rem;
+}
+.nf-download-shell footer a { color: var(--accent); text-decoration: underline; }
+.nf-download-episodes, .nf-download-library ul { display: grid; gap: .55rem; padding: 0; margin: 0; list-style: none; }
+.nf-download-episodes .nf-download-variants { margin: .6rem 0 .7rem 1.3rem; }
+.nf-download-season { display: flex; align-items: center; gap: .6rem; }
+.nf-download-season select { padding: .35rem; color: inherit; background: #242226; border: 1px solid #524b50; }
+.nf-download-queue { display: grid; gap: .6rem; }
+.nf-download-queue > button { justify-self: start; }
+.nf-download-result { display: grid; gap: .4rem; align-items: center; color: var(--accent); }
+.nf-download-result p { margin: 0; }
+.nf-download-result progress { width: 100%; accent-color: var(--accent); }
+.nf-download-result button { justify-self: start; }
+.nf-download-library { max-width: 58rem; }
+.nf-download-library header { padding-bottom: 1.4rem; }
+.nf-download-library li {
+    display: flex;
+    gap: .85rem;
+    align-items: flex-start;
+    padding: .85rem;
+    border: 1px solid #353138;
+    border-radius: .55rem;
+    background: #19181b;
+}
+.nf-download-entry { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.nf-download-entry h2 { margin: 0 0 .15rem; font-size: 1rem; font-weight: 625; }
+.nf-download-entry p { font-size: .85rem; color: #bfb7ab; }
+.nf-download-status { display: inline-block; font-size: .78rem; color: var(--accent); margin: .25rem 0; }
+.nf-download-entry progress { width: min(100%, 16rem); }
+@media (max-width: 450px) {
+    .nf-download-dialog { max-height: calc(100dvh - 1rem); }
+    .nf-download-library li { flex-wrap: wrap; }
+    .nf-download-shell { gap: .8rem; }
+}

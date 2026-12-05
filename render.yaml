@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nightframe-portfolio
+    plan: free
+    runtime: docker
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - key: NIGHTFRAME_REGION
+        value: US

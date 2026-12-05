@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS portfolio_titles (
+  title_id INTEGER PRIMARY KEY REFERENCES titles(id) ON DELETE CASCADE
+);

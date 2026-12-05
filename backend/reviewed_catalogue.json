@@ -1,0 +1,3898 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "91661678",
+        "name": "Within Our Gates HQ",
+        "original_title": "",
+        "year": 1920,
+        "creator": "Oscar Micheaux",
+        "description": "American silent race film Within Our Gates (1920).",
+        "artwork": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Within_Our_Gates_HQ.webm/960px-Within_Our_Gates_HQ.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "runtime": 4804,
+        "genres": [],
+        "license_url": "",
+        "rights": "Public domain",
+        "attribution": "Oscar Micheaux",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=91661678",
+        "sources": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Within_Our_Gates_HQ.webm",
+            "format": "webm",
+            "width": 1440,
+            "height": 1080,
+            "size_bytes": 3025134179,
+            "runtime": 4804,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/webm"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Within_Our_Gates_HQ.webm/Within_Our_Gates_HQ.webm.240p.vp9.webm",
+            "format": "webm",
+            "width": 320,
+            "height": 240,
+            "size_bytes": null,
+            "runtime": 4804,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/webm; codecs=\"vp9, opus\""
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Within_Our_Gates_HQ.webm/Within_Our_Gates_HQ.webm.480p.vp9.webm",
+            "format": "webm",
+            "width": 640,
+            "height": 480,
+            "size_bytes": null,
+            "runtime": 4804,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/webm; codecs=\"vp9, opus\""
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Within_Our_Gates_HQ.webm/Within_Our_Gates_HQ.webm.1080p.vp9.webm",
+            "format": "webm",
+            "width": 1440,
+            "height": 1080,
+            "size_bytes": null,
+            "runtime": 4804,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/webm; codecs=\"vp9, opus\""
+          }
+        ]
+      },
+      "review": {
+        "source_index": 3,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry",
+          "https://www.loc.gov/item/2024600507/",
+          "https://www.copyright.gov/circs/circ15a.pdf",
+          "https://commons.wikimedia.org/wiki/File:Within_Our_Gates_HQ.webm",
+          "https://www.loc.gov/item/mbrs00046435/"
+        ],
+        "rights_note": "Oscar Micheaux’s 1920 U.S. release. The Library of Congress lists the work in its public-domain set, and the Commons edition identifies the Library print. Scope limited to the U.S.",
+        "license_url": "",
+        "attribution": "Oscar Micheaux. Courtesy of the Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Use the complete archive edition unmodified, with its attribution. United States catalogue only.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry",
+          "https://www.loc.gov/item/2024600507/"
+        ],
+        "title": "Within Our Gates",
+        "year": 1920,
+        "description": "Oscar Micheaux's silent feature follows Sylvia Landry as she raises funds for a school in the South.",
+        "artwork": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Within_Our_Gates_HQ.webm/960px-Within_Our_Gates_HQ.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "kind": "feature",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 4500
+      },
+      "category": "Movies",
+      "genres": [
+        "Drama"
+      ],
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 1724550102,
+        "dimensions": [
+          1440,
+          1080
+        ],
+        "duration": 4804.292,
+        "video_codec": "V_VP9",
+        "download_verification": "The approved origin temporarily failed to respond.",
+        "checked_at": "2026-12-05T00:03:01Z",
+        "preview_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Within_Our_Gates_HQ.webm/Within_Our_Gates_HQ.webm.1080p.vp9.webm"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 4804,
+        "width": 1440,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "loc",
+        "external_id": "mbrs00009301",
+        "name": "The Memphis Belle: A Story of a Flying Fortress",
+        "original_title": "",
+        "year": 1944,
+        "creator": "William Wyler and the United States Army Air Forces",
+        "description": "A wartime documentary about the crew of the Memphis Belle during its final scheduled mission.",
+        "artwork": "",
+        "runtime": 2411,
+        "genres": [
+          "Documentary",
+          "History"
+        ],
+        "license_url": "",
+        "rights": "An edition listed in the Library of Congress public-domain National Film Registry selections. Review territory and the exact edition.",
+        "attribution": "Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://www.loc.gov/item/mbrs00009301/",
+        "sources": [
+          {
+            "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00009301/00009301.mp4",
+            "format": "mp4",
+            "width": null,
+            "height": null,
+            "size_bytes": null,
+            "runtime": null,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/mp4"
+          }
+        ],
+        "metadata_origin": "Reviewed Library of Congress record cache"
+      },
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry",
+          "https://www.archives.gov/research/motion-pictures/highlights/memphis-belle-a-story-of-a-flying-fortress",
+          "https://www.loc.gov/item/mbrs00009301/"
+        ],
+        "rights_note": "This Library of Congress viewing copy is part of its U.S. public-domain Registry selections. U.S. Army Air Forces and Office of War Information production.",
+        "license_url": "",
+        "attribution": "William Wyler and the United States War Department. Courtesy of the National Archives and Records Administration and the Library of Congress.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Use the complete archive edition unmodified, with its attribution. United States catalogue only.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry",
+          "https://www.archives.gov/research/motion-pictures/highlights/memphis-belle-a-story-of-a-flying-fortress"
+        ],
+        "title": "The Memphis Belle: A Story of a Flying Fortress",
+        "year": 1944,
+        "description": "William Wyler's wartime documentary follows the crew of the Memphis Belle during its final scheduled mission.",
+        "artwork": "portfolio/artwork/memphis-belle.webp",
+        "kind": "documentary",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 2350
+      },
+      "category": "Movies",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 1536357385,
+        "dimensions": [
+          1440,
+          1080
+        ],
+        "duration": 2410.5,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T00:19:19Z",
+        "preview_url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00009301/00009301.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 2411,
+        "width": 1440,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "loc",
+        "external_id": "mbrs00047382",
+        "name": "The Hitch-Hiker",
+        "original_title": "",
+        "year": 1953,
+        "creator": "Ida Lupino",
+        "description": "An escaped convict takes two friends captive on a road trip in Ida Lupino's film noir.",
+        "artwork": "",
+        "runtime": null,
+        "genres": [
+          "Thriller",
+          "Mystery"
+        ],
+        "license_url": "",
+        "rights": "An edition listed in the Library of Congress public-domain National Film Registry selections. Review territory and the exact edition.",
+        "attribution": "Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://www.loc.gov/item/mbrs00047382/",
+        "sources": [
+          {
+            "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00047382/00047382.mp4",
+            "format": "mp4",
+            "width": null,
+            "height": null,
+            "size_bytes": null,
+            "runtime": null,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/mp4"
+          }
+        ],
+        "metadata_origin": "Reviewed Library of Congress record cache"
+      },
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry",
+          "https://www.loc.gov/item/mbrs00047382/"
+        ],
+        "rights_note": "The Library of Congress public-domain selection links this specific viewing copy. The decision is confined to the original U.S. public-domain edition and its U.S. territory.",
+        "license_url": "",
+        "attribution": "Ida Lupino. Courtesy of the Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Use the complete archive edition unmodified, with its attribution. United States catalogue only.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry",
+          "https://www.loc.gov/item/mbrs00047382/"
+        ],
+        "title": "The Hitch-Hiker",
+        "year": 1953,
+        "description": "A road trip becomes a hostage ordeal in Ida Lupino's 1953 film noir.",
+        "artwork": "portfolio/artwork/the-hitch-hiker.webp",
+        "kind": "feature",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 4000
+      },
+      "category": "Movies",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 1129647946,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 4258.084,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T00:30:42Z",
+        "preview_url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00047382/00047382.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 4258,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569560",
+        "name": "Big Picture: Nurses in the Army",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "National Archives and Records AdministrationARC Identifier 2569560 / Local Identifier 111-TV-290Big Picture: Nurses in the ArmyDVD copied by Master Scanner Thomas Gideon. Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for Operations. U.S. Army Audiovisual Center. (ca. 1974 - 05/15/1984). Americans are well aware of the great and heroic achievements of United States Army nurses. In World War II and during the Korean War, the Army nurse went through great hardship in performance of her duty -- the same dangers endured by the troops which she accompanied into combat. But relatively little has been reported of the Army nurse in peacetime. Yet, she still serves -- not only in the States -- but all over the world. THE BIG PICTURE gives television audiences some impression of the work of an Army nurse overseas. Not only her work will be shown, but how she spends her leisure time and sometimes what she thinks and feels.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569560",
+        "runtime": 1681,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569560",
+        "sources": [
+          {
+            "url": "https://dn800204.us.archive.org/0/items/gov.archives.arc.2569560/gov.archives.arc.2569560_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 121573768,
+            "runtime": 1681,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://unwritten-record.blogs.archives.gov/2020/07/09/the-big-picture-nurses-in-the-army/",
+          "https://catalog.archives.gov/id/2569560",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "rights_note": "The National Archives identifies the complete 1954 U.S. Army television episode 111-TV-290 (ARC 2569560). The digital file derives from the cited government archive edition.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Use the original broadcast edition with its credits in the reviewed U.S. catalogue.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://unwritten-record.blogs.archives.gov/2020/07/09/the-big-picture-nurses-in-the-army/",
+          "https://catalog.archives.gov/id/2569560"
+        ],
+        "title": "Nurses in the Army",
+        "year": 1951,
+        "description": "An archival television documentary on the work of the Army Nurse Corps.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 290,
+        "series": "The Big Picture",
+        "episode_name": "Nurses in the Army",
+        "minimum_seconds": 1630
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 121573768,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1681.382,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T00:27:21Z",
+        "preview_url": "https://dn800204.us.archive.org/0/items/gov.archives.arc.2569560/gov.archives.arc.2569560_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1681,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "nasty-old-people",
+        "name": "Nasty Old People",
+        "original_title": "",
+        "year": 2009,
+        "creator": "Febe Nilsson as Mette Karin Bertling as Elsie Cecile Anckarswärd as Märta Håkan Jeppsson as Mr. W Rune Bergman as Harald Torkel Petersson as Gardener Anna Nevander as Ida David Book as Neo-Nazi",
+        "description": "A young home-care worker reevaluates the world around her as the older people she looks after pull her into their lives.",
+        "artwork": "https://archive.org/services/img/nasty-old-people",
+        "runtime": 5065,
+        "genres": [
+          "Nasty Old People"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.5/se/",
+        "rights": "",
+        "attribution": "Febe Nilsson as Mette Karin Bertling as Elsie Cecile Anckarswärd as Märta Håkan Jeppsson as Mr. W Rune Bergman as Harald Torkel Petersson as Gardener Anna Nevander as Ida David Book as Neo-Nazi",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/nasty-old-people",
+        "sources": [
+          {
+            "url": "https://ia601001.us.archive.org/20/items/nasty-old-people/Nasty%20Old%20People.ia.mp4",
+            "format": "mp4",
+            "width": 1024,
+            "height": 576,
+            "size_bytes": 1351270695,
+            "runtime": 5065,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://creativecommons.org/2009/10/14/new-cc-licensed-feature-length-films-from-sweden-italy/",
+          "https://archive.org/details/nasty-old-people"
+        ],
+        "rights_note": "Creative Commons identifies Hanna Sköld's free feature release. The published Swedish CC BY-NC-SA terms apply to this edition and its soundtrack.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.5/se/",
+        "attribution": "Hanna Sköld and Tangram Film. Original free-release edition. Audio: Swedish.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://creativecommons.org/2009/10/14/new-cc-licensed-feature-length-films-from-sweden-italy/",
+          "https://archive.org/details/nasty-old-people"
+        ],
+        "title": "Nasty Old People",
+        "year": 2009,
+        "description": "A young home-care worker reevaluates the world around her as the older people she looks after pull her into their lives.",
+        "artwork": "portfolio/artwork/nasty-old-people.webp",
+        "kind": "feature",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 4950
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 1351270695,
+        "dimensions": [
+          1024,
+          576
+        ],
+        "duration": 5065.04,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:39Z",
+        "preview_url": "https://ia601001.us.archive.org/20/items/nasty-old-people/Nasty%20Old%20People.ia.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 5065,
+        "width": 1024,
+        "height": 576
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "StarWreckInThePirkining",
+        "name": "Star Wreck: In the Pirkining",
+        "original_title": "",
+        "year": 2005,
+        "creator": "",
+        "description": "Stranded in the past, an ambitious starship captain tries to rewrite history and ends up at war with a rival universe.",
+        "artwork": "https://archive.org/services/img/StarWreckInThePirkining",
+        "runtime": 6212,
+        "genres": [
+          "Finland; Scandinavia; Cult; Comedy; Parody; Sci-Fi; Science Fiction; Ind"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/StarWreckInThePirkining",
+        "sources": [
+          {
+            "url": "https://dn601203.us.archive.org/0/items/StarWreckInThePirkining/StarWreck_512kb.mp4",
+            "format": "mp4",
+            "width": 564,
+            "height": 240,
+            "size_bytes": 451124058,
+            "runtime": 6212,
+            "audio": "",
+            "subtitles": [
+              "https://dn601203.us.archive.org/0/items/StarWreckInThePirkining/StarWreck.asr.srt"
+            ],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Science fiction",
+        "Action",
+        "Comedy"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://wiki.creativecommons.org/wiki/Star_Wreck",
+          "https://archive.org/details/StarWreckInThePirkining"
+        ],
+        "rights_note": "Creative Commons documents the complete 103-minute noncommercial, no-derivatives internet release. The later Imperial Edition is separate.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "attribution": "Samuli Torssonen, Timo Vuorensola and the Star Wreck team. Original free online cut. Audio: Finnish.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://wiki.creativecommons.org/wiki/Star_Wreck",
+          "https://archive.org/details/StarWreckInThePirkining"
+        ],
+        "title": "Star Wreck: In the Pirkinning",
+        "year": 2005,
+        "description": "Stranded in the past, an ambitious starship captain tries to rewrite history and ends up at war with a rival universe.",
+        "artwork": "portfolio/artwork/star-wreck-in-the-pirkinning.webp",
+        "kind": "feature",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 6100
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 451124058,
+        "dimensions": [
+          564,
+          240
+        ],
+        "duration": 6211.679,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:30:28Z",
+        "preview_url": "https://dn601203.us.archive.org/0/items/StarWreckInThePirkining/StarWreck_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 6212,
+        "width": 564,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "valkaama",
+        "name": "Valkaama",
+        "original_title": "",
+        "year": 2010,
+        "creator": "Tim Baumann",
+        "description": "Two young men from different places cross paths in northern Scandinavia on their way to a place called Valkaama.",
+        "artwork": "https://archive.org/services/img/valkaama",
+        "runtime": 5593,
+        "genres": [
+          "open source",
+          "open source film"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights": "",
+        "attribution": "Tim Baumann",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/valkaama",
+        "sources": [
+          {
+            "url": "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_720p.mp4",
+            "format": "mp4",
+            "width": 854,
+            "height": 480,
+            "size_bytes": 575902916,
+            "runtime": 5586,
+            "audio": "",
+            "subtitles": [
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_de.srt",
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_en.srt",
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_es.srt",
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_fr.srt",
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_it.srt",
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_pl.srt",
+              "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_Subtitles_pl_utf8.srt"
+            ],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Drama",
+        "Adventure"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://www.valkaama.com/",
+          "https://wiki.creativecommons.org/Case_Studies/Valkaama"
+        ],
+        "rights_note": "The filmmaker identifies the complete collaborative feature as CC BY-SA. Creative Commons documents the 93-minute 2010 release and the original 3.0 licence.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Tim Baumann and the Valkaama open film team. Source: valkaama.com and Internet Archive.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.valkaama.com/",
+          "https://wiki.creativecommons.org/Case_Studies/Valkaama"
+        ],
+        "title": "Valkaama",
+        "year": 2010,
+        "description": "Two young men from different places cross paths in northern Scandinavia on their way to a place called Valkaama.",
+        "artwork": "portfolio/artwork/valkaama.webp",
+        "kind": "feature",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 5450
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 575902916,
+        "dimensions": [
+          854,
+          480
+        ],
+        "duration": 5585.96,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:39Z",
+        "preview_url": "https://dn800304.us.archive.org/0/items/valkaama/Valkaama_720p.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 5586,
+        "width": 854,
+        "height": 480
+      }
+    },
+    {
+      "record": {
+        "provider": "loc",
+        "external_id": "2017604960",
+        "name": "All my babies...a midwife's own story",
+        "original_title": "",
+        "year": 1953,
+        "creator": "George C. Stoney",
+        "description": "Mary Francis Hill Coley cares for mothers and newborns in rural Georgia in George Stoney’s documentary.",
+        "artwork": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00197476/00197476_0001.jpg",
+        "runtime": 3300,
+        "genres": [
+          "Documentary"
+        ],
+        "license_url": "",
+        "rights": "U.S. National Film Registry public-domain reuse selection",
+        "attribution": "",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://www.loc.gov/item/2017604960/",
+        "sources": [
+          {
+            "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00197476/00197476.mp4",
+            "format": "mp4",
+            "width": null,
+            "height": null,
+            "size_bytes": null,
+            "runtime": null,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/mp4"
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+          "https://www.loc.gov/item/2017604960/"
+        ],
+        "rights_note": "The exact Library of Congress file belongs to its U.S. public-domain National Film Registry reuse selection.",
+        "license_url": "",
+        "attribution": "Courtesy of the Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+          "https://www.loc.gov/item/2017604960/"
+        ],
+        "title": "All My Babies: A Midwife's Own Story",
+        "year": 1953,
+        "description": "Mary Francis Hill Coley cares for mothers and newborns in rural Georgia in George Stoney’s documentary.",
+        "artwork": "portfolio/artwork/all-my-babies-a-midwife-s-own-story.webp",
+        "kind": "documentary",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 3100
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 877677188,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 3299.75,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:29:00Z",
+        "preview_url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00197476/00197476.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 3300,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "tpb-afk",
+        "name": "TPB AFK: The Pirate Bay Away From Keyboard",
+        "original_title": "",
+        "year": 2013,
+        "creator": "Simon Klose",
+        "description": "Filmmaker Simon Klose follows the founders of The Pirate Bay as their court case tests the limits of online file sharing.",
+        "artwork": "https://archive.org/services/img/tpb-afk",
+        "runtime": 4927,
+        "genres": [
+          "The Pirate Bay",
+          "TPB",
+          "Away from Keyboard",
+          "AFK",
+          "TPB AFK",
+          "TPBAFK",
+          "TPB.AFK",
+          "BitTorrent",
+          "Torrent",
+          "thepiratebay",
+          "piratebay",
+          "copyright",
+          "lawsuit",
+          "court",
+          "Pirate Party",
+          "documentary",
+          "movie",
+          "film",
+          "Peter Sunde",
+          "Fredrik Neij"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "rights": "",
+        "attribution": "Simon Klose",
+        "language": "Swedish · English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/tpb-afk",
+        "sources": [
+          {
+            "url": "https://dn800306.us.archive.org/0/items/tpb-afk/TPB.AFK.2013.1080p.h264-SimonKlose.mp4",
+            "format": "mp4",
+            "width": 853,
+            "height": 480,
+            "size_bytes": 513412718,
+            "runtime": 4927,
+            "audio": "",
+            "subtitles": [
+              "https://dn800306.us.archive.org/0/items/tpb-afk/tpb-afk_english.srt"
+            ],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Documentary",
+        "Technology"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://teamopen.cc/simon/",
+          "https://archive.org/details/tpb-afk"
+        ],
+        "rights_note": "The filmmaker released distinct editions. This long version is the published BY-NC-ND file, not the shorter remix edition. Preserve the exact release intact.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "attribution": "Simon Klose and Nonami Film. Original noncommercial no-derivatives festival edition.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://teamopen.cc/simon/",
+          "https://archive.org/details/tpb-afk"
+        ],
+        "title": "TPB AFK: The Pirate Bay Away From Keyboard",
+        "year": 2013,
+        "description": "Filmmaker Simon Klose follows the founders of The Pirate Bay as their court case tests the limits of online file sharing.",
+        "artwork": "portfolio/artwork/tpb-afk-the-pirate-bay-away-from-keyboard.webp",
+        "kind": "documentary",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 4820
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 513412718,
+        "dimensions": [
+          854,
+          480
+        ],
+        "duration": 4927.17,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:39Z",
+        "preview_url": "https://dn800306.us.archive.org/0/items/tpb-afk/TPB.AFK.2013.1080p.h264-SimonKlose.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 4927,
+        "width": 854,
+        "height": 480
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "TheInternetsOwnBoyTheStoryOfAaronSwartz",
+        "name": "The Internet's Own Boy: The Story of Aaron Swartz",
+        "original_title": "",
+        "year": 2014,
+        "creator": "Brian Knappenberger",
+        "description": "Brian Knappenberger follows the life of programmer and activist Aaron Swartz and the federal case that preceded his death.",
+        "artwork": "https://archive.org/services/img/TheInternetsOwnBoyTheStoryOfAaronSwartz",
+        "runtime": 7200,
+        "genres": [
+          "Aaron Swartz; documentary; hacktivism; suicide; jstor; MIT; CFAA; Cory D"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "Brian Knappenberger",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/TheInternetsOwnBoyTheStoryOfAaronSwartz",
+        "sources": [
+          {
+            "url": "https://dn600206.us.archive.org/0/items/TheInternetsOwnBoyTheStoryOfAaronSwartz/TheInternetsOwnBoy_TheStoryofAaronSwartz-HD.mp4",
+            "format": "mp4",
+            "width": 1280,
+            "height": 720,
+            "size_bytes": 1572023339,
+            "runtime": 6300,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Documentary",
+        "Technology"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://blog.openlibrary.org/2014/06/27/the-internets-own-boy-premieres-today/",
+          "https://archive.org/details/TheInternetsOwnBoyTheStoryOfAaronSwartz"
+        ],
+        "rights_note": "Open Library links to this exact permissioned Internet Archive release. Preserve the full CC noncommercial edition with credits.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "attribution": "Brian Knappenberger, Luminant Media, Participant Media and FilmBuff. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://blog.openlibrary.org/2014/06/27/the-internets-own-boy-premieres-today/",
+          "https://archive.org/details/TheInternetsOwnBoyTheStoryOfAaronSwartz"
+        ],
+        "title": "The Internet's Own Boy: The Story of Aaron Swartz",
+        "year": 2014,
+        "description": "Brian Knappenberger follows the life of programmer and activist Aaron Swartz and the federal case that preceded his death.",
+        "artwork": "portfolio/artwork/the-internet-s-own-boy-the-story-of-aaron-swartz.webp",
+        "kind": "documentary",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 6000
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 1572023339,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "duration": 6299.925,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:39Z",
+        "preview_url": "https://dn600206.us.archive.org/0/items/TheInternetsOwnBoyTheStoryOfAaronSwartz/TheInternetsOwnBoy_TheStoryofAaronSwartz-HD.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 6300,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "VODO128TheYesMenFixTheWorld-P2PEdition",
+        "name": "The Yes Men Fix The World - P2P Edition / VODO / 128",
+        "original_title": "",
+        "year": 2010,
+        "creator": "The Yes Men",
+        "description": "Andy Bichlbaum and Mike Bonanno stage elaborate corporate impersonations to challenge how powerful institutions respond to public crises.",
+        "artwork": "https://archive.org/services/img/VODO128TheYesMenFixTheWorld-P2PEdition",
+        "runtime": 5740,
+        "genres": [
+          "The Yes Men Fix The World - P2P Edition / VODO / 128"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "The Yes Men",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/VODO128TheYesMenFixTheWorld-P2PEdition",
+        "sources": [
+          {
+            "url": "https://dn801201.us.archive.org/0/items/VODO128TheYesMenFixTheWorld-P2PEdition/The.Yes.Men.Fix.The.World.P2P.Edition.2010.Xvid-VODO.mp4",
+            "format": "mp4",
+            "width": 654,
+            "height": 360,
+            "size_bytes": 596591494,
+            "runtime": 5740,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Movies",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://theyesmen.org/movies/yes-men-fix-world-2009",
+          "https://web.archive.org/web/20130129120853/http://vodo.net:80/theyesmen"
+        ],
+        "rights_note": "The filmmakers' VODO peer-to-peer release is a separate edition with its own noncommercial no-derivatives terms.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "attribution": "The Yes Men, Andy Bichlbaum and Mike Bonanno. Exact 2010 VODO Peer-to-Peer Edition. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://theyesmen.org/movies/yes-men-fix-world-2009",
+          "https://web.archive.org/web/20130129120853/http://vodo.net:80/theyesmen"
+        ],
+        "title": "The Yes Men Fix the World: P2P Edition",
+        "year": 2010,
+        "description": "Andy Bichlbaum and Mike Bonanno stage elaborate corporate impersonations to challenge how powerful institutions respond to public crises.",
+        "artwork": "portfolio/artwork/the-yes-men-fix-the-world-p2p-edition.webp",
+        "kind": "documentary",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 5500
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 596591494,
+        "dimensions": [
+          654,
+          360
+        ],
+        "duration": 5739.622,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:43Z",
+        "preview_url": "https://dn801201.us.archive.org/0/items/VODO128TheYesMenFixTheWorld-P2PEdition/The.Yes.Men.Fix.The.World.P2P.Edition.2010.Xvid-VODO.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 5740,
+        "width": 654,
+        "height": 360
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "126665605",
+        "name": "Charge - Blender Open Movie-full movie",
+        "original_title": "",
+        "year": 2022,
+        "creator": "Blender Studio",
+        "description": "An exhausted scavenger breaks into a power facility in search of a charge, then discovers what is guarding it.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/ffd458f8-adaf-4d95-8e09-8cbef33fd9b4.jpg",
+        "runtime": 263,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Blender Studio",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=126665605",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/01d4421b-55f7-4349-bb6c-b8aa3053ffe4-1080.mp4",
+            "format": "mp4",
+            "width": 2580,
+            "height": 1080,
+            "size_bytes": 100635721,
+            "runtime": 263,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/04da454b-9893-4184-98f3-248d00625efe"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Science fiction",
+        "Action"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=126665605"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=126665605"
+        ],
+        "title": "Charge",
+        "year": 2022,
+        "description": "An exhausted scavenger breaks into a power facility in search of a charge, then discovers what is guarding it.",
+        "artwork": "portfolio/artwork/charge.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 248
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 100635721,
+        "dimensions": [
+          2580,
+          1080
+        ],
+        "duration": 262.749,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:51Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/01d4421b-55f7-4349-bb6c-b8aa3053ffe4-1080.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 263,
+        "width": 2580,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "90795798",
+        "name": "Coffee Run - Blender Open Movie-full movie",
+        "original_title": "",
+        "year": 2020,
+        "creator": "Blender Foundation",
+        "description": "A woman’s memories race past as she sprints through a stylized landscape fueled by caffeine.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1.jpg",
+        "runtime": 185,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Blender Foundation",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=90795798",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-804.mp4",
+            "format": "mp4",
+            "width": 1920,
+            "height": 804,
+            "size_bytes": 42603365,
+            "runtime": 184,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=90795798"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=90795798"
+        ],
+        "title": "Coffee Run",
+        "year": 2020,
+        "description": "A woman’s memories race past as she sprints through a stylized landscape fueled by caffeine.",
+        "artwork": "portfolio/artwork/coffee-run.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 174
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 42603365,
+        "dimensions": [
+          1920,
+          804
+        ],
+        "duration": 184.67,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:56Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-804.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 185,
+        "width": 1920,
+        "height": 804
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "46666797",
+        "name": "Cosmos Laundromat - First Cycle - Official Blender Foundation release",
+        "original_title": "",
+        "year": 2015,
+        "creator": "Blender Foundation",
+        "description": "A lonely sheep meets a mysterious stranger who offers him a chance to try a different life.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/f507dfdc-e73e-45a4-9778-d758cbe1ce96.jpg",
+        "runtime": 731,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "rights": "Creative Commons Attribution-Share Alike 3.0",
+        "attribution": "Blender Foundation",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=46666797",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/f507dfdc-e73e-45a4-9778-d758cbe1ce96-804.mp4",
+            "format": "mp4",
+            "width": 1920,
+            "height": 804,
+            "size_bytes": 229615260,
+            "runtime": 730,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/f507dfdc-e73e-45a4-9778-d758cbe1ce96"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=46666797"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=46666797"
+        ],
+        "title": "Cosmos Laundromat: First Cycle",
+        "year": 2015,
+        "description": "A lonely sheep meets a mysterious stranger who offers him a chance to try a different life.",
+        "artwork": "portfolio/artwork/cosmos-laundromat--first-cycle.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 720
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 229615260,
+        "dimensions": [
+          1920,
+          804
+        ],
+        "duration": 730.617,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:54Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/f507dfdc-e73e-45a4-9778-d758cbe1ce96-804.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 731,
+        "width": 1920,
+        "height": 804
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "79398399",
+        "name": "Glass Half - Blender Open Movie-full movie",
+        "original_title": "",
+        "year": 2015,
+        "creator": "Blender Foundation",
+        "description": "Two visitors at an art gallery spar over the meaning of the pictures on display.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/64222c8a-c4c7-4b3b-9850-7fb2078edcf6.jpg",
+        "runtime": 193,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Blender Foundation",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=79398399",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-1080.mp4",
+            "format": "mp4",
+            "width": 1920,
+            "height": 1080,
+            "size_bytes": 41836933,
+            "runtime": 193,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/64222c8a-c4c7-4b3b-9850-7fb2078edcf6"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=79398399"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=79398399"
+        ],
+        "title": "Glass Half",
+        "year": 2015,
+        "description": "Two visitors at an art gallery spar over the meaning of the pictures on display.",
+        "artwork": "portfolio/artwork/glass-half.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 181
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 41836933,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 193.26,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:54Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-1080.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 193,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "191817212",
+        "name": "SINGULARITY - Blender Open Movie-full movie",
+        "original_title": "",
+        "year": 2026,
+        "creator": "Blender Studio",
+        "description": "A painterly journey through space explores vast machines and strange environments.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/54d3fc9c-96ba-4108-bb2f-ba27f5c71ae9.jpg",
+        "runtime": 391,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Blender Studio",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=191817212",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/f91fd74e-a81f-48ec-b92b-c9504ac46e31-1080.mp4",
+            "format": "mp4",
+            "width": 2578,
+            "height": 1080,
+            "size_bytes": 236934618,
+            "runtime": 391,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/1ba07bbb-1456-4293-99a6-833fa450eda0"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Science fiction",
+        "Adventure"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=191817212"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=191817212"
+        ],
+        "title": "Singularity",
+        "year": 2026,
+        "description": "A painterly journey through space explores vast machines and strange environments.",
+        "artwork": "portfolio/artwork/singularity.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 380
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 236934618,
+        "dimensions": [
+          2578,
+          1080
+        ],
+        "duration": 391.001,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:58Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/f91fd74e-a81f-48ec-b92b-c9504ac46e31-1080.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 391,
+        "width": 2578,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "112160024",
+        "name": "Sprite Fright - Open Movie by Blender Studio",
+        "original_title": "",
+        "year": 2021,
+        "creator": "Blender Studio",
+        "description": "Teenagers stumble upon a colony of tiny mushroom creatures during a hiking trip in the British countryside.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/ff105d09-ca07-4128-b5f7-6e25351bb899.jpg",
+        "runtime": 630,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Blender Studio",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=112160024",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/a69d68a5-a0e0-4a80-9d66-49f093c97aaf-804.mp4",
+            "format": "mp4",
+            "width": 1920,
+            "height": 804,
+            "size_bytes": 110581245,
+            "runtime": 630,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/a69d68a5-a0e0-4a80-9d66-49f093c97aaf"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Horror"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=112160024"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=112160024"
+        ],
+        "title": "Sprite Fright",
+        "year": 2021,
+        "description": "Teenagers stumble upon a colony of tiny mushroom creatures during a hiking trip in the British countryside.",
+        "artwork": "portfolio/artwork/sprite-fright.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 620
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 110581245,
+        "dimensions": [
+          1920,
+          804
+        ],
+        "duration": 629.888,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:50Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/a69d68a5-a0e0-4a80-9d66-49f093c97aaf-804.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 630,
+        "width": 1920,
+        "height": 804
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "137469478",
+        "name": "WING IT! - Blender Open Movie-full movie",
+        "original_title": "",
+        "year": 2023,
+        "creator": "Blender Studio",
+        "description": "A fastidious engineer's launch plans are interrupted by an enthusiastic and unexpectedly helpful companion.",
+        "artwork": "https://video.blender.org/lazy-static/thumbnails/87971309-dcb1-4583-b4f5-f4521dad2fc8.jpg",
+        "runtime": 238,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Blender Studio",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=137469478",
+        "sources": [
+          {
+            "url": "https://video.blender.org/object-storage/web_videos/9178581e-4d24-4a67-adf2-a30eadfaf32f-1080.mp4",
+            "format": "mp4",
+            "width": 1920,
+            "height": 1080,
+            "size_bytes": 226484097,
+            "runtime": 238,
+            "audio": "Soundtrack in complete release",
+            "subtitles": [],
+            "mime": ""
+          }
+        ],
+        "metadata_origin": "Commons provenance. Creator's official matching full-length file: https://video.blender.org/videos/watch/bd0084a5-1d26-4816-ab5e-1bad9e2fb990"
+      },
+      "category": "Movies",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Adventure"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=137469478"
+        ],
+        "rights_note": "The Blender rights holder identifies Open Movie content as openly licensed. The exact Commons file identifies the project release and licence.",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "attribution": "Blender Foundation / Blender Studio. Complete Open Movie; original credits and soundtrack retained.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://studio.blender.org/remixing/",
+          "https://commons.wikimedia.org/?curid=137469478"
+        ],
+        "title": "Wing It!",
+        "year": 2023,
+        "description": "A fastidious engineer's launch plans are interrupted by an enthusiastic and unexpectedly helpful companion.",
+        "artwork": "portfolio/artwork/wing-it.webp",
+        "kind": "animated_short",
+        "season": null,
+        "episode": null,
+        "series": "",
+        "episode_name": "",
+        "minimum_seconds": 228
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 226484097,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "duration": 237.917,
+        "video_codec": "avc1",
+        "download_verification": "verified",
+        "checked_at": "2026-12-05T09:28:51Z",
+        "preview_url": "https://video.blender.org/object-storage/web_videos/9178581e-4d24-4a67-adf2-a30eadfaf32f-1080.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 238,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "record": {
+        "provider": "commons",
+        "external_id": "72690617",
+        "name": "Morevna Episode 3.0.2 (English)",
+        "original_title": "",
+        "year": 2018,
+        "creator": "Morevna Project",
+        "description": "Princess Marya Morevna leaves for a gathering, and Ivan uncovers a secret within her mansion.",
+        "artwork": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Morevna_Episode_3.0.2_%28English%29.webm/960px-Morevna_Episode_3.0.2_%28English%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "runtime": 618,
+        "genres": [],
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "rights": "Creative Commons Attribution 4.0",
+        "attribution": "Morevna Project",
+        "language": "",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://commons.wikimedia.org/?curid=72690617",
+        "sources": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/Morevna_Episode_3.0.2_%28English%29.webm/Morevna_Episode_3.0.2_%28English%29.webm.240p.vp9.webm",
+            "format": "webm",
+            "width": 426,
+            "height": 240,
+            "size_bytes": null,
+            "runtime": 618,
+            "audio": "",
+            "subtitles": [],
+            "mime": "video/webm; codecs=\"vp9, opus\""
+          }
+        ]
+      },
+      "category": "Anime",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://morevnaproject.org/anime/episode-3/",
+          "https://morevnaproject.org/anime/episode-3-old2/sources/",
+          "https://commons.wikimedia.org/wiki/File:Morevna_Episode_3.0.2_(English).webm"
+        ],
+        "rights_note": "The studio identifies the work and translation as CC BY-SA 4.0. Retain the terms declared in the exact file description.",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Morevna Project and Konstantin Dmitriev. Complete English-language Episode 3.0.2. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://morevnaproject.org/anime/episode-3/",
+          "https://morevnaproject.org/anime/episode-3-old2/sources/"
+        ],
+        "title": "Episode 3",
+        "year": 2016,
+        "description": "Princess Marya Morevna leaves for a gathering, and Ivan uncovers a secret within her mansion.",
+        "artwork": "portfolio/artwork/morevna.webp",
+        "kind": "anime",
+        "season": 1,
+        "episode": 3,
+        "series": "Morevna",
+        "episode_name": "Episode 3",
+        "minimum_seconds": 600
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 17839160,
+        "dimensions": [
+          426,
+          240
+        ],
+        "duration": 617.608,
+        "video_codec": "V_VP9",
+        "download_verification": "The approved origin temporarily failed to respond.",
+        "checked_at": "2026-12-05T09:30:28Z",
+        "preview_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/Morevna_Episode_3.0.2_%28English%29.webm/Morevna_Episode_3.0.2_%28English%29.webm.240p.vp9.webm"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 618,
+        "width": 427,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "pioneer-one-ep.-1-earthfall-pilot",
+        "name": "PIONEER ONE Ep. 1 Earthfall Pilot",
+        "original_title": "",
+        "year": 2011,
+        "creator": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as ",
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "https://archive.org/services/img/pioneer-one-ep.-1-earthfall-pilot",
+        "runtime": 1896,
+        "genres": [
+          "PIONEER ONE Ep. 1 Earthfall Pilot"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights": "",
+        "attribution": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as Dileo Laurence Cantor as Norton Einar Gunn as McClellan Laura Graham as Jane Campbell",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/pioneer-one-ep.-1-earthfall-pilot",
+        "sources": [
+          {
+            "url": "https://ia600100.us.archive.org/13/items/pioneer-one-ep.-1-earthfall-pilot/PIONEER%20ONE%20Ep.1%20Earthfall-Pilot.ia.mp4",
+            "format": "mp4",
+            "width": 1280,
+            "height": 720,
+            "size_bytes": 506390582,
+            "runtime": 1896,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Science fiction",
+        "Thriller",
+        "Drama"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "rights_note": "Use the licence displayed in the complete episode's opening credits and the creators' original VODO terms. Ignore the Archive uploader's different licence label.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "attribution": "Josh Bernhard, Bracey Smith and the Pioneer One team. Original VODO release. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "title": "Earthfall",
+        "year": 2010,
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "portfolio/artwork/pioneer-one.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 1,
+        "series": "Pioneer One",
+        "episode_name": "Earthfall",
+        "minimum_seconds": 1884
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 506390582,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "duration": 1896.305,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:43Z",
+        "preview_url": "https://ia600100.us.archive.org/13/items/pioneer-one-ep.-1-earthfall-pilot/PIONEER%20ONE%20Ep.1%20Earthfall-Pilot.ia.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1896,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "pioneer-one-ep.-2-the-man-from-mars_202608",
+        "name": "PIONEER ONE Ep. 2 The Man From Mars",
+        "original_title": "",
+        "year": 2011,
+        "creator": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as ",
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "https://archive.org/services/img/pioneer-one-ep.-2-the-man-from-mars_202608",
+        "runtime": 2322,
+        "genres": [
+          "PIONEER ONE Ep. 2 The Man From Mars"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights": "",
+        "attribution": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as Dileo Laurence Cantor as Norton Einar Gunn as McClellan Laura Graham as Jane Campbell",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/pioneer-one-ep.-2-the-man-from-mars_202608",
+        "sources": [
+          {
+            "url": "https://ia601504.us.archive.org/4/items/pioneer-one-ep.-2-the-man-from-mars_202608/PIONEER%20ONE%20Ep.2%20The%20Man%20From%20Mars.ia.mp4",
+            "format": "mp4",
+            "width": 1280,
+            "height": 720,
+            "size_bytes": 612235008,
+            "runtime": 2322,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Science fiction",
+        "Thriller",
+        "Drama"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "rights_note": "Use the licence displayed in the complete episode's opening credits and the creators' original VODO terms. Ignore the Archive uploader's different licence label.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "attribution": "Josh Bernhard, Bracey Smith and the Pioneer One team. Original VODO release. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "title": "The Man from Mars",
+        "year": 2010,
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "portfolio/artwork/pioneer-one.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 2,
+        "series": "Pioneer One",
+        "episode_name": "The Man from Mars",
+        "minimum_seconds": 2310
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 612235008,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "duration": 2322.042,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:43Z",
+        "preview_url": "https://ia601504.us.archive.org/4/items/pioneer-one-ep.-2-the-man-from-mars_202608/PIONEER%20ONE%20Ep.2%20The%20Man%20From%20Mars.ia.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 2322,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "pioneer-one-ep.-3-alone-in-the-night",
+        "name": "PIONEER ONE Ep. 3 Alone In The Night",
+        "original_title": "",
+        "year": 2011,
+        "creator": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as ",
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "https://archive.org/services/img/pioneer-one-ep.-3-alone-in-the-night",
+        "runtime": 1875,
+        "genres": [
+          "PIONEER ONE Ep. 3 Alone In The Night"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights": "",
+        "attribution": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as Dileo Laurence Cantor as Norton Einar Gunn as McClellan Laura Graham as Jane Campbell",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/pioneer-one-ep.-3-alone-in-the-night",
+        "sources": [
+          {
+            "url": "https://ia600408.us.archive.org/5/items/pioneer-one-ep.-3-alone-in-the-night/PIONEER%20ONE%20Ep.3%20Alone%20in%20the%20Night.ia.mp4",
+            "format": "mp4",
+            "width": 1280,
+            "height": 720,
+            "size_bytes": 489702452,
+            "runtime": 1875,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Science fiction",
+        "Thriller",
+        "Drama"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "rights_note": "Use the licence displayed in the complete episode's opening credits and the creators' original VODO terms. Ignore the Archive uploader's different licence label.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "attribution": "Josh Bernhard, Bracey Smith and the Pioneer One team. Original VODO release. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "title": "Alone in the Night",
+        "year": 2010,
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "portfolio/artwork/pioneer-one.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 3,
+        "series": "Pioneer One",
+        "episode_name": "Alone in the Night",
+        "minimum_seconds": 1863
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 489702452,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "duration": 1874.733,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:44Z",
+        "preview_url": "https://ia600408.us.archive.org/5/items/pioneer-one-ep.-3-alone-in-the-night/PIONEER%20ONE%20Ep.3%20Alone%20in%20the%20Night.ia.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1875,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "pioneer-one-ep.-4-triangular-diploma",
+        "name": "PIONEER ONE Ep. 4 Triangular Diploma",
+        "original_title": "",
+        "year": 2011,
+        "creator": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as ",
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "https://archive.org/services/img/pioneer-one-ep.-4-triangular-diploma",
+        "runtime": 2027,
+        "genres": [
+          "PIONEER ONE Ep. 4 Triangular Diploma"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights": "",
+        "attribution": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as Dileo Laurence Cantor as Norton Einar Gunn as McClellan Laura Graham as Jane Campbell",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/pioneer-one-ep.-4-triangular-diploma",
+        "sources": [
+          {
+            "url": "https://ia600105.us.archive.org/11/items/pioneer-one-ep.-4-triangular-diploma/PIONEER%20ONE%20Ep.4%20Triangular%20Diploma.ia.mp4",
+            "format": "mp4",
+            "width": 1280,
+            "height": 720,
+            "size_bytes": 519616399,
+            "runtime": 2027,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Science fiction",
+        "Thriller",
+        "Drama"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "rights_note": "Use the licence displayed in the complete episode's opening credits and the creators' original VODO terms. Ignore the Archive uploader's different licence label.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "attribution": "Josh Bernhard, Bracey Smith and the Pioneer One team. Original VODO release. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "title": "Triangular Diploma",
+        "year": 2010,
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "portfolio/artwork/pioneer-one.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 4,
+        "series": "Pioneer One",
+        "episode_name": "Triangular Diploma",
+        "minimum_seconds": 2015
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 519616399,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "duration": 2026.708,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:48Z",
+        "preview_url": "https://ia600105.us.archive.org/11/items/pioneer-one-ep.-4-triangular-diploma/PIONEER%20ONE%20Ep.4%20Triangular%20Diploma.ia.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 2027,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "pioneer-one-ep.-6-war-of-the-world-3mp-4_202608",
+        "name": "PIONEER ONE Ep. 6 War Of The World 3",
+        "original_title": "",
+        "year": 2011,
+        "creator": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as ",
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "https://archive.org/services/img/pioneer-one-ep.-6-war-of-the-world-3mp-4_202608",
+        "runtime": 2640,
+        "genres": [
+          "PIONEER ONE Ep. 6 War Of The World 3"
+        ],
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights": "",
+        "attribution": "James Rich as Tom Taylor Alexandra Blatt as Sofie Larson Aleksandr Evtushenko as Yuri Jack Haley as Dr. Zachary Walzer (a character based on Robert Zubrin)[14] Matthew Foster played Walzer in the original pilot Guy Wegener as Vernon E. James Ford as Dileo Laurence Cantor as Norton Einar Gunn as McClellan Laura Graham as Jane Campbell",
+        "language": "eng",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/pioneer-one-ep.-6-war-of-the-world-3mp-4_202608",
+        "sources": [
+          {
+            "url": "https://ia601006.us.archive.org/10/items/pioneer-one-ep.-6-war-of-the-world-3mp-4_202608/PIONEER%20ONE%20Ep.6%20War%20of%20the%20World3mp4.ia.mp4",
+            "format": "mp4",
+            "width": 1280,
+            "height": 720,
+            "size_bytes": 682324078,
+            "runtime": 2640,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Science fiction",
+        "Thriller",
+        "Drama"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "creative_commons",
+        "evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "rights_note": "Use the licence displayed in the complete episode's opening credits and the creators' original VODO terms. Ignore the Archive uploader's different licence label.",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "attribution": "Josh Bernhard, Bracey Smith and the Pioneer One team. Original VODO release. Audio: English.",
+        "regions": [],
+        "worldwide": true,
+        "download": true,
+        "offline": true,
+        "conditions": "Noncommercial use only; keep the original credits and distribute this edition unmodified.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://www.youtube.com/channel/UC7nNt1foz_OtCVqVRDwjlBA",
+          "https://movielounge.ilja.space/?id=pioneer_one_2010&view=video"
+        ],
+        "title": "War of the World",
+        "year": 2010,
+        "description": "A Soviet spacecraft crashes in North America, and investigators unravel the origin of its only passenger.",
+        "artwork": "portfolio/artwork/pioneer-one.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 6,
+        "series": "Pioneer One",
+        "episode_name": "War of the World",
+        "minimum_seconds": 2628
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 682324078,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "duration": 2640.272,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:48Z",
+        "preview_url": "https://ia601006.us.archive.org/10/items/pioneer-one-ep.-6-war-of-the-world-3mp-4_202608/PIONEER%20ONE%20Ep.6%20War%20of%20the%20World3mp4.ia.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 2640,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569674",
+        "name": "Big Picture: Religious Emphasis Day in Philadelphia",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569674",
+        "runtime": 1721,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569674",
+        "sources": [
+          {
+            "url": "https://dn600204.us.archive.org/0/items/gov.archives.arc.2569674/gov.archives.arc.2569674_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 124004430,
+            "runtime": 1721,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569674",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-407. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569674",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Religious Emphasis Day in Philadelphia",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 407,
+        "series": "The Big Picture",
+        "episode_name": "Religious Emphasis Day in Philadelphia",
+        "minimum_seconds": 1711
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 124004430,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1721.222,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:57Z",
+        "preview_url": "https://dn600204.us.archive.org/0/items/gov.archives.arc.2569674/gov.archives.arc.2569674_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1721,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569675",
+        "name": "Big Picture: The General Marshall Story",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569675",
+        "runtime": 1720,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569675",
+        "sources": [
+          {
+            "url": "https://dn600308.us.archive.org/0/items/gov.archives.arc.2569675/gov.archives.arc.2569675_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 124163537,
+            "runtime": 1720,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569675",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-408. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569675",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "The General Marshall Story",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 408,
+        "series": "The Big Picture",
+        "episode_name": "The General Marshall Story",
+        "minimum_seconds": 1710
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 124163537,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1719.72,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:54Z",
+        "preview_url": "https://dn600308.us.archive.org/0/items/gov.archives.arc.2569675/gov.archives.arc.2569675_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1720,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569676",
+        "name": "Big Picture: Army Newsreel No. 2",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569676",
+        "runtime": 1725,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569676",
+        "sources": [
+          {
+            "url": "https://dn800306.us.archive.org/0/items/gov.archives.arc.2569676/gov.archives.arc.2569676_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 124278731,
+            "runtime": 1725,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569676",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-409. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569676",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Army Newsreel No. 2",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 409,
+        "series": "The Big Picture",
+        "episode_name": "Army Newsreel No. 2",
+        "minimum_seconds": 1715
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 124278731,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1724.525,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:53Z",
+        "preview_url": "https://dn800306.us.archive.org/0/items/gov.archives.arc.2569676/gov.archives.arc.2569676_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1725,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569683",
+        "name": "Big Picture: Seven Year End Report",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569683",
+        "runtime": 1650,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569683",
+        "sources": [
+          {
+            "url": "https://dn800201.us.archive.org/0/items/gov.archives.arc.2569683/gov.archives.arc.2569683_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 119003314,
+            "runtime": 1650,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569683",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-418. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569683",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Seven Year End Report",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 418,
+        "series": "The Big Picture",
+        "episode_name": "Seven Year End Report",
+        "minimum_seconds": 1640
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 119003314,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1650.184,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:53Z",
+        "preview_url": "https://dn800201.us.archive.org/0/items/gov.archives.arc.2569683/gov.archives.arc.2569683_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1650,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569685",
+        "name": "Big Picture: A Debt is Honored",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569685",
+        "runtime": 1737,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569685",
+        "sources": [
+          {
+            "url": "https://dn800300.us.archive.org/0/items/gov.archives.arc.2569685/gov.archives.arc.2569685_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 125235395,
+            "runtime": 1737,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569685",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-420. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569685",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "A Debt is Honored",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 420,
+        "series": "The Big Picture",
+        "episode_name": "A Debt is Honored",
+        "minimum_seconds": 1727
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 125235395,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1736.737,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:48Z",
+        "preview_url": "https://dn800300.us.archive.org/0/items/gov.archives.arc.2569685/gov.archives.arc.2569685_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1737,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569686",
+        "name": "Big Picture: Pentomic Seventh Army",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569686",
+        "runtime": 1683,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569686",
+        "sources": [
+          {
+            "url": "https://dn600202.us.archive.org/0/items/gov.archives.arc.2569686/gov.archives.arc.2569686_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 121598781,
+            "runtime": 1683,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569686",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-421. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569686",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Pentomic Seventh Army",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 421,
+        "series": "The Big Picture",
+        "episode_name": "Pentomic Seventh Army",
+        "minimum_seconds": 1673
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 121598781,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1682.717,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:57Z",
+        "preview_url": "https://dn600202.us.archive.org/0/items/gov.archives.arc.2569686/gov.archives.arc.2569686_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1683,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569687",
+        "name": "Big Picture: Alaska: The Outpost State",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569687",
+        "runtime": 1719,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569687",
+        "sources": [
+          {
+            "url": "https://dn600207.us.archive.org/0/items/gov.archives.arc.2569687/gov.archives.arc.2569687_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 124055521,
+            "runtime": 1719,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569687",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-422. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569687",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Alaska: The Outpost State",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 422,
+        "series": "The Big Picture",
+        "episode_name": "Alaska: The Outpost State",
+        "minimum_seconds": 1709
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 124055521,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1718.719,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:57Z",
+        "preview_url": "https://dn600207.us.archive.org/0/items/gov.archives.arc.2569687/gov.archives.arc.2569687_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1719,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569688",
+        "name": "Big Picture: Okinawa: Bastion in the Pacific",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569688",
+        "runtime": 1694,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569688",
+        "sources": [
+          {
+            "url": "https://dn600201.us.archive.org/0/items/gov.archives.arc.2569688/gov.archives.arc.2569688_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 122381697,
+            "runtime": 1694,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569688",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-423. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569688",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Okinawa: Bastion in the Pacific",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 423,
+        "series": "The Big Picture",
+        "episode_name": "Okinawa: Bastion in the Pacific",
+        "minimum_seconds": 1684
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 122381697,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1693.861,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:23:58Z",
+        "preview_url": "https://dn600201.us.archive.org/0/items/gov.archives.arc.2569688/gov.archives.arc.2569688_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1694,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569689",
+        "name": "Big Picture: U.S. Military Assistance Advisory Group (MAAG)",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569689",
+        "runtime": 1709,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569689",
+        "sources": [
+          {
+            "url": "https://dn800303.us.archive.org/0/items/gov.archives.arc.2569689/gov.archives.arc.2569689_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 123120552,
+            "runtime": 1709,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569689",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-424. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569689",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "U.S. Military Assistance Advisory Group (MAAG)",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 424,
+        "series": "The Big Picture",
+        "episode_name": "U.S. Military Assistance Advisory Group (MAAG)",
+        "minimum_seconds": 1699
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 123120552,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1708.943,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:01Z",
+        "preview_url": "https://dn800303.us.archive.org/0/items/gov.archives.arc.2569689/gov.archives.arc.2569689_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1709,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569690",
+        "name": "Big Picture: The Joseph Warren Stilwell Story",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569690",
+        "runtime": 1712,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569690",
+        "sources": [
+          {
+            "url": "https://dn800305.us.archive.org/0/items/gov.archives.arc.2569690/gov.archives.arc.2569690_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 123608712,
+            "runtime": 1712,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569690",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-425. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569690",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "The Joseph Warren Stilwell Story",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 425,
+        "series": "The Big Picture",
+        "episode_name": "The Joseph Warren Stilwell Story",
+        "minimum_seconds": 1702
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 123608712,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1712.179,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:01Z",
+        "preview_url": "https://dn800305.us.archive.org/0/items/gov.archives.arc.2569690/gov.archives.arc.2569690_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1712,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569691",
+        "name": "Big Picture: Flying Soldiers",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569691",
+        "runtime": 1733,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569691",
+        "sources": [
+          {
+            "url": "https://dn601200.us.archive.org/0/items/gov.archives.arc.2569691/gov.archives.arc.2569691_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 125134337,
+            "runtime": 1733,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569691",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-426. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569691",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Flying Soldiers",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 426,
+        "series": "The Big Picture",
+        "episode_name": "Flying Soldiers",
+        "minimum_seconds": 1723
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 125134337,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1733.034,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:02Z",
+        "preview_url": "https://dn601200.us.archive.org/0/items/gov.archives.arc.2569691/gov.archives.arc.2569691_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1733,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569692",
+        "name": "Big Picture: The Patrol",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569692",
+        "runtime": 1722,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569692",
+        "sources": [
+          {
+            "url": "https://dn800302.us.archive.org/0/items/gov.archives.arc.2569692/gov.archives.arc.2569692_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 124363403,
+            "runtime": 1722,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569692",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-427. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569692",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "The Patrol",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 427,
+        "series": "The Big Picture",
+        "episode_name": "The Patrol",
+        "minimum_seconds": 1712
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 124363403,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1722.289,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:02Z",
+        "preview_url": "https://dn800302.us.archive.org/0/items/gov.archives.arc.2569692/gov.archives.arc.2569692_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1722,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569693",
+        "name": "Big Picture: The Code of the Fighting Man",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569693",
+        "runtime": 1745,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569693",
+        "sources": [
+          {
+            "url": "https://dn801208.us.archive.org/0/items/gov.archives.arc.2569693/gov.archives.arc.2569693_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 125981544,
+            "runtime": 1745,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569693",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-428. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569693",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "The Code of the Fighting Man",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 428,
+        "series": "The Big Picture",
+        "episode_name": "The Code of the Fighting Man",
+        "minimum_seconds": 1735
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 125981544,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1744.945,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:06Z",
+        "preview_url": "https://dn801208.us.archive.org/0/items/gov.archives.arc.2569693/gov.archives.arc.2569693_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1745,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569694",
+        "name": "Big Picture: Character Guidance",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569694",
+        "runtime": 1706,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569694",
+        "sources": [
+          {
+            "url": "https://dn600203.us.archive.org/0/items/gov.archives.arc.2569694/gov.archives.arc.2569694_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 123229499,
+            "runtime": 1706,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569694",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-429. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569694",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "Character Guidance",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 429,
+        "series": "The Big Picture",
+        "episode_name": "Character Guidance",
+        "minimum_seconds": 1696
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 123229499,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1706.44,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:06Z",
+        "preview_url": "https://dn600203.us.archive.org/0/items/gov.archives.arc.2569694/gov.archives.arc.2569694_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1706,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569695",
+        "name": "Big Picture: People to People",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569695",
+        "runtime": 1694,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569695",
+        "sources": [
+          {
+            "url": "https://dn601203.us.archive.org/0/items/gov.archives.arc.2569695/gov.archives.arc.2569695_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 122174711,
+            "runtime": 1694,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569695",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-430. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569695",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "People to People",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 430,
+        "series": "The Big Picture",
+        "episode_name": "People to People",
+        "minimum_seconds": 1684
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 122174711,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1694.061,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:06Z",
+        "preview_url": "https://dn601203.us.archive.org/0/items/gov.archives.arc.2569695/gov.archives.arc.2569695_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1694,
+        "width": 320,
+        "height": 240
+      }
+    },
+    {
+      "record": {
+        "provider": "archive",
+        "external_id": "gov.archives.arc.2569697",
+        "name": "Big Picture: The Common Defense",
+        "original_title": "",
+        "year": null,
+        "creator": "National Archives and Records Administration",
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "https://archive.org/services/img/gov.archives.arc.2569697",
+        "runtime": 1744,
+        "genres": [
+          "archives.gov;public.resource.org"
+        ],
+        "license_url": "",
+        "rights": "",
+        "attribution": "National Archives and Records Administration",
+        "language": "English",
+        "regions": [],
+        "identifiers": {},
+        "page": "https://archive.org/details/gov.archives.arc.2569697",
+        "sources": [
+          {
+            "url": "https://dn601200.us.archive.org/0/items/gov.archives.arc.2569697/gov.archives.arc.2569697_512kb.mp4",
+            "format": "mp4",
+            "width": 320,
+            "height": 240,
+            "size_bytes": 125739013,
+            "runtime": 1744,
+            "audio": "",
+            "subtitles": [],
+            "mime": ""
+          }
+        ]
+      },
+      "category": "Series",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "review": {
+        "source_index": 0,
+        "subtitle_tracks": [],
+        "basis": "public_domain",
+        "evidence": [
+          "https://catalog.archives.gov/id/2569697",
+          "https://www.archives.gov/research/motion-pictures/permissions",
+          "https://unwritten-record.blogs.archives.gov/tag/the-big-picture/"
+        ],
+        "rights_note": "The official Army production is catalogued by NARA as 111-TV-433. The NARA transfer is used unmodified with US-only clearance.",
+        "license_url": "",
+        "attribution": "U.S. Army Signal Corps. Courtesy of the National Archives and Records Administration. Audio: English.",
+        "regions": [
+          "US"
+        ],
+        "worldwide": false,
+        "download": true,
+        "offline": true,
+        "conditions": "Retain source attribution and the complete unmodified edition in the reviewed scope.",
+        "expiry": "",
+        "verified": true,
+        "identity_evidence": [
+          "https://catalog.archives.gov/id/2569697",
+          "https://www.archives.gov/research/motion-pictures/permissions"
+        ],
+        "title": "The Common Defense",
+        "year": 1951,
+        "description": "Complete broadcasts from the U.S. Army Signal Corps television documentary series.",
+        "artwork": "portfolio/artwork/big-picture-547.webp",
+        "kind": "episode",
+        "season": 1,
+        "episode": 433,
+        "series": "The Big Picture",
+        "episode_name": "The Common Defense",
+        "minimum_seconds": 1734
+      },
+      "inspection": {
+        "verification": "verified",
+        "size_bytes": 125739013,
+        "dimensions": [
+          320,
+          240
+        ],
+        "duration": 1743.544,
+        "video_codec": "avc1",
+        "download_verification": "The CDN must allow credential-free cross-origin download access.",
+        "checked_at": "2026-12-05T09:24:07Z",
+        "preview_url": "https://dn601200.us.archive.org/0/items/gov.archives.arc.2569697/gov.archives.arc.2569697_512kb.mp4"
+      },
+      "browser": {
+        "started": true,
+        "seeked": true,
+        "duration": 1744,
+        "width": 320,
+        "height": 240
+      }
+    }
+  ]
+}

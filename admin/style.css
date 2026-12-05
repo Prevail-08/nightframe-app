@@ -1,0 +1,222 @@
+[hidden] {
+    display: none!important;
+}
+
+.admin {
+    width: 100%;
+    padding-block: 1.7rem 4rem;
+    max-width: 80rem;
+}
+
+.admin h1 {
+    font-size: clamp(2.05rem,5vw,3.6rem);
+    margin: .35rem 0;
+}
+
+.admin h2 {
+    margin: 0 0 .9rem;
+}
+
+.media-manager summary { font-size: 1.1rem; font-weight: 700; cursor: pointer; }
+.media-manager form, .media-manager #media-target { margin-top: 1rem; }
+.media-manager #media-status:empty { display: none; }
+.media-record { border-top: 1px solid var(--line); margin-top: .9rem; padding-top: .75rem; overflow-wrap: anywhere; }
+.media-record p { margin: .35rem 0; }
+.media-manager .actions label { display: inline-flex; align-items: center; gap: .4rem; }
+.media-manager .actions input[type=checkbox] { width: auto; }
+
+.admin #status:empty,.error:empty {
+    display: none;
+}
+
+.admin #status {
+    background: #172333;
+    border: 1px solid var(--line);
+    padding: .65rem .9rem;
+    border-radius: 8px;
+    margin-bottom: .9rem;
+}
+
+.site-header #logout {
+    margin-left: auto;
+}
+
+.workspace-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.panel {
+    background: #121824;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: clamp(.9rem,2.5vw,1.45rem);
+    margin-bottom: 1rem;
+    min-width: 0;
+}
+
+.login {
+    max-width: 30rem;
+    margin: 4vh auto;
+}
+
+.admin form {
+    display: grid;
+    gap: .8rem;
+}
+
+.admin form>button {
+    justify-self: start;
+}
+
+.admin label {
+    display: grid;
+    gap: .3rem;
+    color: #c3cddd;
+    font-size: .9rem;
+}
+
+.admin input:not([type=checkbox]),.admin textarea,.admin select {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #34415a;
+    background: #0e1420;
+    border-radius: 7px;
+    color: var(--text);
+    padding: .55rem .6rem;
+    font: inherit;
+}
+
+.admin textarea {
+    resize: vertical;
+}
+
+.admin fieldset {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin: 0;
+    min-width: 0;
+}
+
+.admin legend {
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+.field-grid,.taxonomy {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: .8rem;
+}
+
+.admin .check {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    margin: .25rem .75rem .25rem 0;
+}
+
+.episode-editor {
+    display: grid;
+    grid-template-columns: 4.5rem 4.5rem 1fr 1fr auto;
+    gap: .55rem;
+    align-items: end;
+    margin: .55rem 0;
+}
+
+.danger {
+    color: #ffc7c9;
+    background: #351e28;
+    border-color: #59303e;
+}
+
+.danger:hover {
+    background: #512936;
+}
+
+.admin-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding: .65rem 0;
+    gap: .8rem;
+}
+
+.admin-row .actions {
+    margin: 0;
+}
+
+.admin-row:last-child {
+    padding-bottom: 0;
+}
+
+.admin-row p {
+    font-size: .85rem;
+    margin-top: .22rem;
+}
+
+.admin-row strong {
+    overflow-wrap: anywhere;
+}
+
+.admin .tax-form {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    margin: .65rem 0;
+}
+
+.tax-form label:first-child {
+    flex: 1 1 8rem;
+}
+
+.tax-form+.tax-form {
+    border-top: 1px solid var(--line);
+    padding-top: .65rem;
+}
+
+.error {
+    color: #ffb6b9;
+}
+
+.admin button:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+
+@media(max-width:780px) {
+    .taxonomy {
+        grid-template-columns: 1fr;
+    }
+    .episode-editor {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        border-bottom: 1px solid var(--line);
+        padding-bottom: .6rem;
+    }
+}
+
+@media(max-width:490px) {
+    .field-grid {
+        grid-template-columns: 1fr;
+    }
+    .admin-row {
+        align-items: start;
+    }
+    .admin-row .actions {
+        flex-wrap: nowrap;
+        gap: .35rem;
+    }
+    .admin-row .button {
+        padding: .5rem;
+    }
+}
+
+#acquisition-manager form { margin-block: 1rem; }
+#acq-review { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+#acq-summary { overflow-wrap: anywhere; }
+.acq-preview { display: grid; gap: .7rem; margin-block: 1rem; }
+.acq-preview video, .acq-preview iframe { width: min(100%, 48rem); aspect-ratio: 16 / 9; background: #08090c; border: 0; }

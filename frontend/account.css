@@ -1,0 +1,119 @@
+.nf-header-account { display: flex; align-items: center; gap: .55rem; justify-content: flex-end; white-space: nowrap; }
+.nf-header-account:has(.nf-profile) > .nf-library { display: none; }
+.nf-profile-signin, .nf-profile > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    min-height: 2.15rem;
+    padding: .3rem .55rem;
+    color: #eee8dc;
+    font-size: .88rem;
+    border: 1px solid var(--line);
+    border-radius: .45rem;
+    background: #1c1b1d;
+    cursor: pointer;
+}
+.nf-profile { position: relative; }
+.nf-profile > summary { list-style: none; }
+.nf-profile > summary::-webkit-details-marker { display: none; }
+.nf-account-initials {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: #352c23;
+    color: #f0cb92;
+    font-size: .7rem;
+    letter-spacing: .02em;
+}
+.nf-profile-name { overflow: hidden; text-overflow: ellipsis; max-width: 8rem; }
+.nf-profile-links {
+    display: grid;
+    position: absolute;
+    z-index: 9;
+    right: 0;
+    top: calc(100% + .42rem);
+    width: min(16rem, calc(100vw - 2rem));
+    padding: .45rem;
+    border: 1px solid #403832;
+    border-radius: .55rem;
+    background: #1c1a1c;
+    box-shadow: 0 .7rem 2rem #09080980;
+    color: #ede8de;
+    white-space: normal;
+}
+.nf-profile-links > strong { padding: .52rem .6rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.nf-profile-links > :is(a, button) {
+    display: block; padding: .5rem .6rem; color: inherit; font: inherit; font-size: .9rem;
+    text-align: left; border: 0; background: transparent; border-radius: .3rem; cursor: pointer;
+}
+.nf-profile-links > :is(a, button):hover { background: #2c2828; color: var(--accent); }
+.nf-profile-links > p { margin: .4rem .55rem; color: var(--muted); font-size: .8rem; }
+.nf-profile-watch .nf-profile-links { position: static; min-width: min(13rem, 100%); width: 100%; margin-top: .4rem; }
+.nf-watch-page[data-collapsed=true] .nf-profile-watch .nf-profile-name { display: none; }
+.nf-watch-page[data-collapsed=true] .nf-profile-watch .nf-profile-links { font-size: .75rem; }
+.nf-watch-page[data-collapsed=true] .nf-profile-watch .nf-profile-links > :is(a, button) { font-size: .7rem; padding: .4rem .15rem; overflow-wrap: anywhere; }
+.nf-account-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    width: min(58rem, calc(100% - 2rem));
+    margin: clamp(1.5rem, 7vw, 5rem) auto;
+    border: 1px solid #3c3737;
+    overflow: hidden;
+    border-radius: .7rem;
+    background: #19181a;
+    min-height: min(31rem, 65vh);
+}
+.nf-account-form { align-self: center; padding: clamp(1.35rem, 5vw, 3rem); min-width: 0; }
+.nf-account-form h1, .nf-account-settings h1, .nf-account-continue h1 {
+    font-family: inherit; font-size: clamp(2rem, 4vw, 3.05rem); font-weight: 660; letter-spacing: -.045em;
+    line-height: 1.08; margin: 0 0 .65rem;
+}
+.nf-account-note, .nf-account-settings-header p { color: #c6beb0; font-size: .92rem; margin: 0 0 1.1rem; }
+.nf-account-form form, .nf-account-settings form { display: grid; gap: .9rem; }
+.nf-account-form form label, .nf-account-settings form label { display: grid; gap: .35rem; color: #ebe3d6; font-size: .92rem; }
+.nf-account-form input, .nf-account-settings :is(input:not([type=checkbox]), select) {
+    width: 100%; color: #f3eee6; background: #222124; border: 1px solid #514746; border-radius: .36rem;
+    font: inherit; min-height: 2.65rem; padding: .52rem .65rem;
+}
+.nf-account-form .nf-action, .nf-account-settings .nf-action { justify-self: start; min-height: 2.55rem; font-weight: 650; }
+.nf-account-form .nf-account-note { margin-block: 0 .45rem; }
+.nf-account-links { display: flex; flex-wrap: wrap; gap: .65rem 1.05rem; margin-top: 1.2rem; font-size: .88rem; }
+.nf-account-links a, .nf-account-note a { color: var(--accent); text-decoration: underline; text-underline-offset: .16em; }
+.nf-account-art { position: relative; background: #211c20; border-left: 1px solid #3e3536; min-height: 100%; }
+.nf-account-art img { width: 100%; height: 100%; position: absolute; object-fit: cover; object-position: center 42%; }
+.nf-account-art span { position: absolute; bottom: .75rem; right: .8rem; font-size: .77rem; background: #141215db; padding: .24rem .43rem; border-radius: .25rem; }
+.nf-account-status { margin: .1rem 0; color: var(--accent); }
+.nf-account-error { margin: .1rem 0; color: #ffb6a5; }
+.nf-account-settings { max-width: 52rem; margin-block: clamp(1.4rem, 6vw, 3.8rem); }
+.nf-account-settings h2, .nf-account-continue h2 { font-family: inherit; font-weight: 650; }
+.nf-account-settings-form, .nf-account-panel, .nf-account-verify {
+    padding: clamp(.9rem, 3vw, 1.35rem); background: #19181a; border: 1px solid #3c3737; border-radius: .55rem; margin-bottom: 1rem;
+}
+.nf-account-settings-form h2 { margin: 0; font-size: 1.22rem; }
+.nf-account-field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+.nf-account-settings form label.nf-account-check { display: flex; align-items: flex-start; gap: .6rem; }
+.nf-account-check input, .nf-account-continue progress { accent-color: var(--accent); }
+.nf-account-panel > summary { cursor: pointer; }
+.nf-account-panel form { margin-top: .75rem; }
+.nf-account-actions { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
+.nf-account-continue { max-width: 64rem; }
+.nf-account-continue nav { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1rem 0; }
+.nf-account-continue ul { padding: 0; list-style: none; display: grid; gap: .7rem; }
+.nf-account-continue li { display: flex; gap: .85rem; padding: .75rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--panel); }
+.nf-account-continue li img { width: 4.8rem; aspect-ratio: 2/3; object-fit: cover; border-radius: .3rem; }
+.nf-account-continue li h2 { margin: 0; font-size: 1.15rem; }
+.nf-account-continue li p { margin: .3rem 0; }
+.nf-account-continue li progress { width: min(100%, 16rem); display: block; margin: .55rem 0; }
+.nf-account-continue li > div { min-width: 0; }
+
+@media (max-width: 650px) {
+    .nf-account-shell { display: block; min-height: 0; }
+    .nf-account-art { display: none; }
+    .nf-profile-name { display: none; }
+    .nf-header-account { gap: .3rem; }
+    .nf-profile-signin { font-size: .78rem; white-space: nowrap; padding-inline: .35rem; }
+    .nf-account-field-grid { grid-template-columns: minmax(0, 1fr); }
+}

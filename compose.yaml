@@ -1,0 +1,38 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env.production
+    expose:
+      - "8000"
+    volumes:
+      - database:/data
+      - ./media:/app/media:ro
+    healthcheck:
+      test: ["CMD", "python", "-m", "backend.production"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      NIGHTFRAME_DOMAIN: ${NIGHTFRAME_DOMAIN:?Set NIGHTFRAME_DOMAIN}
+      NIGHTFRAME_PROXY_TOKEN: ${NIGHTFRAME_PROXY_TOKEN:?Set NIGHTFRAME_PROXY_TOKEN}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  database:
+  caddy_data:
+  caddy_config:

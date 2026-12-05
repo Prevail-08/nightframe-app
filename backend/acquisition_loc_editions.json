@@ -1,0 +1,46 @@
+{
+  "2017604960": {
+    "name": "All My Babies: A Midwife's Own Story",
+    "date": "1953",
+    "creator": "George C. Stoney",
+    "description": "Mary Francis Hill Coley cares for mothers and newborns in rural Georgia.",
+    "runtime": 3300,
+    "genres": ["Documentary", "History"],
+    "digital_id": "00197476",
+    "artwork": null,
+    "rights": "A U.S. public-domain edition in the Library of Congress National Film Registry reuse selection."
+  },
+  "mbrs00009301": {
+    "name": "The Memphis Belle: A Story of a Flying Fortress",
+    "date": "1944",
+    "creator": "William Wyler and the United States Army Air Forces",
+    "description": "A wartime documentary about the crew of the Memphis Belle during its final scheduled mission.",
+    "runtime": 2411,
+    "genres": ["Documentary", "History"],
+    "digital_id": "00009301",
+    "artwork": null,
+    "rights": "An edition listed in the Library of Congress public-domain National Film Registry selections. Review territory and the exact edition."
+  },
+  "mbrs00047382": {
+    "name": "The Hitch-Hiker",
+    "date": "1953",
+    "creator": "Ida Lupino",
+    "description": "An escaped convict takes two friends captive on a road trip in Ida Lupino's film noir.",
+    "runtime": null,
+    "genres": ["Thriller", "Mystery"],
+    "digital_id": "00047382",
+    "artwork": null,
+    "rights": "An edition listed in the Library of Congress public-domain National Film Registry selections. Review territory and the exact edition."
+  },
+  "mbrs00046435": {
+    "name": "Within Our Gates",
+    "date": "1920",
+    "creator": "Oscar Micheaux",
+    "description": "Sylvia Landry seeks support for a school in the South in Oscar Micheaux's silent feature.",
+    "runtime": null,
+    "genres": ["Drama"],
+    "digital_id": "00046435",
+    "artwork": null,
+    "rights": "An edition listed in the Library of Congress public-domain National Film Registry selections. Review territory and the exact edition."
+  }
+}
